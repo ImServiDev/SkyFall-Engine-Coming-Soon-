@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.png" alt="SkyFall Engine logo" width="320">
+</p>
+
 # SkyFall Engine
 
 **A Roblox Studio-style game engine, scripted in Luau, for making your own games for Steam and itch.io.**
@@ -7,6 +11,10 @@ SkyFall Engine is an independent, MIT-licensed fork of [Godot Engine](https://go
 The goal is simple: if you learned to make games on Roblox, you should be able to take those skills and your Luau code and ship a standalone game you own and can sell.
 
 > **Status:** early development. The source code will be published in this repository soon. This README tracks progress and upcoming releases.
+
+<p align="center">
+  <img src="docs/screenshots/editor.png" alt="SkyFall Engine editor with Explorer, Properties and the 3D viewport" width="100%">
+</p>
 
 ---
 
@@ -65,6 +73,35 @@ The goal is simple: if you learned to make games on Roblox, you should be able t
 
 ---
 
+## Screenshots
+
+### Editor
+Explorer, Properties, ribbon toolbar and the 3D viewport with move, rotate and scale tools.
+
+![Editor](docs/screenshots/editor.png)
+
+### Lighting
+Full control over time of day, sun, moon, shadows, ambient light, fog and post-processing, with presets.
+
+![Lighting properties](docs/screenshots/lighting.png)
+
+### Luau scripting
+A native Luau script editor with syntax highlighting, autocompletion and familiar services like `TweenService`.
+
+![Luau script editor](docs/screenshots/scripting.png)
+
+### Animation editor
+A Blender-style animation editor with a dope sheet, curves, keyframes, poses and actions for rigged models.
+
+![Animation editor](docs/screenshots/animation.png)
+
+### SkyFall Hub
+The start screen: recent games, templates, archive and one-click game creation.
+
+![SkyFall Hub](docs/screenshots/hub.png)
+
+---
+
 ## Roadmap
 
 | Area | Planned |
@@ -82,7 +119,7 @@ The goal is simple: if you learned to make games on Roblox, you should be able t
 ## Upcoming releases
 
 1. **Source code**: the full engine and editor source, with build instructions for Windows.
-2. **Showcase**: screenshots and videos of the editor, the hub and sample games.
+2. **Showcase**: videos of the editor, the hub and sample games.
 3. **First alpha build**: a downloadable Windows build of the editor with sample templates.
 4. **Documentation**: API reference and tutorials.
 
